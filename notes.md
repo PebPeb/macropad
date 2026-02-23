@@ -1,2 +1,0 @@
-MX
-Kailh Socket MX
